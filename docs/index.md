@@ -14,6 +14,6 @@ Les premiers installateurs sont en préparation pour Ubuntu 24.04 (x86-64), macO
 
 Empreinte de la clé primaire
 
-
+`9A9C3AD9D798A03094D8AFFBE3383256746317DB`
 
 [Accueil d’Islam Sénégal](https://islamsenegal.com/)
