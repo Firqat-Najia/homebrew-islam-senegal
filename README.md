@@ -1,7 +1,13 @@
-# Islam Sénégal Desktop
+# Islam Sénégal Homebrew tap
 
-Installeurs et métadonnées des gestionnaires de paquets pour l’application de bureau Islam Sénégal.
+Cask de l’application de bureau Islam Sénégal pour macOS (Apple Silicon) :
 
-- [Page de téléchargement](https://firqat-najia.github.io/homebrew-islam-senegal/)
-- [Versions](https://github.com/Firqat-Najia/homebrew-islam-senegal/releases)
-- [Islam Sénégal](https://islamsenegal.com/)
+```bash
+brew install --cask firqat-najia/islam-senegal/islam-senegal
+```
+
+Téléchargements et dépôt APT pour Ubuntu : https://downloads.islamsenegal.com/
+
+`Casks/islam-senegal.rb` est mis à jour automatiquement à chaque version par le workflow
+`desktop-release.yml` de [islamsenegal-apps](https://github.com/Firqat-Najia/islamsenegal-apps).
+Ne le modifiez pas à la main.
