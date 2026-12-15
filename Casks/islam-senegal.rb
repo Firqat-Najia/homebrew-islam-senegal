@@ -1,6 +1,6 @@
 cask "islam-senegal" do
-  version "1.1.0"
-  sha256 "655c54f74e87625fe0f6be4bbf0af03ac88ffdcd8e60302fca4e5b66fc578a0e"
+  version "1.2.0"
+  sha256 "f2c65a93d49e9c68c3ab2a1ee5873e1a450d15da03ec169a50288b3ccbb94afe"
 
   url "https://github.com/Firqat-Najia/islamsenegal-apps/releases/download/desktop-v#{version}/islam-senegal-#{version}-macos-arm64.dmg"
   name "Islam Sénégal"
